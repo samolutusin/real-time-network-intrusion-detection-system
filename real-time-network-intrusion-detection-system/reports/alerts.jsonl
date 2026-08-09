@@ -1,0 +1,1 @@
+{"timestamp": "2026-08-08T23:31:20.491311+00:00", "prediction": "ATTACK", "confidence": 0.7033, "src_ip": "192.168.18.6", "dst_ip": "51.132.193.104", "protocol": "TCP", "src_port": 54187, "dst_port": 443, "packet_count": 16, "byte_count": 2937}

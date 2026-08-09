@@ -466,3 +466,41 @@ Use this project only for:
 - Systems for which you have explicit permission
 
 The real-time component is passive monitoring and classification. It does not perform exploitation, denial-of-service, credential theft, or unauthorized access.
+
+## Project Demonstration
+
+### 1. Model Training
+
+The Random Forest intrusion detection model was trained using engineered network-flow features.
+
+![Model Training](screenshots/01-training.png)
+
+### 2. Model Evaluation
+
+The trained model was evaluated using precision, recall, F1-score and other classification metrics.
+
+![Model Evaluation](screenshots/02-evaluation.png)
+
+### 3. Confusion Matrix
+
+The confusion matrix provides a visual representation of the model's classification performance.
+
+![Confusion Matrix](screenshots/03-confusion-matrix.png)
+
+### 4. Feature Importance
+
+Random Forest feature-importance analysis was used to identify the network-flow characteristics contributing most to the model's decisions.
+
+![Feature Importance](screenshots/04-feature-importance.png)
+
+### 5. Real-Time Intrusion Detection
+
+The system performs passive network monitoring and uses the trained machine-learning model to classify observed network flows.
+
+![Real-Time Alert](screenshots/05-realtime-alert.png)
+
+### 6. Security Dashboard
+
+A Streamlit dashboard provides a visual interface for reviewing detected security alerts.
+
+![IDS Dashboard](screenshots/06-dashboard.png)
