@@ -503,4 +503,4 @@ The system performs passive network monitoring and uses the trained machine-lear
 
 A Streamlit dashboard provides a visual interface for reviewing detected security alerts.
 
-![IDS Dashboard](screenshots/06-dashboard.png)
+![IDS Dashboard](screenshots/06-dashboard.jpeg)
